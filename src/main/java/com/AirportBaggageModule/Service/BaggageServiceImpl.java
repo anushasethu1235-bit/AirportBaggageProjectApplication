@@ -14,6 +14,7 @@ public class BaggageServiceImpl implements BaggageService {
 
     @Override
     public Baggage storeBaggage(Baggage baggage) {
+
         return baggageRepository.save(baggage);
     }
 

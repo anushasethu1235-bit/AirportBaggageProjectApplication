@@ -19,10 +19,4 @@ public class Baggage {
     private String storageSection;
     private boolean hasConnectedFlight;
     private String destinationAirport;
-
-//    public boolean isHasConnectedFlight() {
-//    }
-//
-//    public String getDestinationAirport() {
-//    }
 }
